@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Traductor a Alfabeto Dactilológico Boliviano</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Traductor a Alfabeto Dactilológico Boliviano</h1>
+      <p class="sub">Escribe texto y míralo representado con la fuente dactilológica</p>
+    </header>
+    <section class="translator">
+      <div class="left">
+        <label for="inputText" class="label">Texto original</label>
+        <textarea id="inputText" placeholder="Escribe aquí..." rows="8">Escribe aquí...</textarea>
+      </div>
+      <div class="right">
+        <label for="display" class="label">Vista dactilológica</label>
+        <div id="display" class="display">Escribe aquí...</div>
+        <div class="controls">
+          <button id="decreaseBtn">➖</button>
+          <button id="increaseBtn">➕</button>
+          <button id="printBtn">🖨️ Imprimir</button>
+          <button id="pdfBtn">📥 Descargar PDF</button>
+        </div>
+      </div>
+    </section>
+    <footer class="footer">
+      <small>Nota: Coloca el archivo /fonts/AlfabetoBoliviano.ttf.</small>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

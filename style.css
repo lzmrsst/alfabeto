@@ -1,0 +1,18 @@
+@font-face {
+  font-family: 'AlfabetoDactilologico';
+  src: url('fonts/AlfabetoBoliviano.ttf') format('truetype');
+}
+body { font-family: Arial, sans-serif; background:#f5f6f8; margin:0; padding:0; }
+.container { max-width:1000px; margin:0 auto; padding:20px; }
+header { text-align:center; margin-bottom:20px; }
+.translator { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+textarea { width:100%; min-height:200px; padding:10px; font-size:16px; }
+.display { min-height:200px; padding:20px; font-family:'AlfabetoDactilologico', sans-serif; font-size:48px; border:1px solid #ccc; text-align:center; }
+.controls { margin-top:10px; display:flex; gap:10px; justify-content:center; }
+button { padding:10px 15px; cursor:pointer; }
+@media (max-width:768px){ .translator { grid-template-columns:1fr; } }
+@media print {
+  body * { visibility:hidden; }
+  #display, #display * { visibility:visible; }
+  #display { position:absolute; top:0; left:0; width:100%; }
+}
